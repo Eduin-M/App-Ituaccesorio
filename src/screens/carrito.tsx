@@ -4,14 +4,14 @@ import { CompositeScreenProps } from "@react-navigation/native";
 import type { BottomTabScreenProps } from "@react-navigation/bottom-tabs";
 import type { NativeStackScreenProps } from "@react-navigation/native-stack";
 
-import { AppButton } from "../components/app-button";
-import { GlassCard } from "../components/glass-card";
-import { ScreenHeader } from "../components/screen-header";
-import { Stepper } from "../components/stepper";
-import { aUsd, aBs, tasas } from "../data/mock";
-import type { RootStackParams, TabsParams } from "../navigation/app-navigator";
-import { useApp } from "../store";
-import { colors, fontFamily, radius, spacing } from "../theme";
+import { AppButton } from "@/components/app-button";
+import { GlassCard } from "@/components/glass-card";
+import { ScreenHeader } from "@/components/screen-header";
+import { Stepper } from "@/components/stepper";
+import { aUsd, aBs, tasas } from "@/data/mock";
+import type { RootStackParams, TabsParams } from "@/navigation/app-navigator";
+import { useApp } from "@/store";
+import { colors, fontFamily, radius, spacing } from "@/theme";
 
 type Props = CompositeScreenProps<
   BottomTabScreenProps<TabsParams, "Carrito">,

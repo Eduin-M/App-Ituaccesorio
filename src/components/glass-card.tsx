@@ -1,6 +1,6 @@
 import { StyleSheet, View, type ViewProps } from "react-native";
 
-import { colors, radius, spacing } from "../theme";
+import { colors, radius, spacing } from "@/theme";
 
 /** Card de vidrio — base de todas las superficies (STYLE_GUIDE §6). */
 export function GlassCard({ style, children, ...rest }: ViewProps) {

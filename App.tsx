@@ -10,8 +10,8 @@ import { SpaceGrotesk_500Medium, SpaceGrotesk_700Bold } from "@expo-google-fonts
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { View, ActivityIndicator, StyleSheet } from "react-native";
 
-import AppNavigator from "./src/navigation/app-navigator";
-import { colors } from "./src/theme";
+import AppNavigator from "@/navigation/app-navigator";
+import { colors } from "@/theme";
 
 export default function App() {
   const [fontsLoaded] = useFonts({

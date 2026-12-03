@@ -1,7 +1,7 @@
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 
-import { colors, fontFamily } from "../theme";
+import { colors, fontFamily } from "@/theme";
 
 type Props = {
   cantidad: number;

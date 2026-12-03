@@ -5,11 +5,11 @@ import { CompositeScreenProps } from "@react-navigation/native";
 import type { BottomTabScreenProps } from "@react-navigation/bottom-tabs";
 import type { NativeStackScreenProps } from "@react-navigation/native-stack";
 
-import { AppButton } from "../components/app-button";
-import { aUsd, aBs, PRODUCTOS, type Clase, type Producto } from "../data/mock";
-import type { RootStackParams, TabsParams } from "../navigation/app-navigator";
-import { useApp } from "../store";
-import { colors, fontFamily, radius, spacing } from "../theme";
+import { AppButton } from "@/components/app-button";
+import { aUsd, aBs, PRODUCTOS, type Clase, type Producto } from "@/data/mock";
+import type { RootStackParams, TabsParams } from "@/navigation/app-navigator";
+import { useApp } from "@/store";
+import { colors, fontFamily, radius, spacing } from "@/theme";
 
 type Props = CompositeScreenProps<
   BottomTabScreenProps<TabsParams, "Catalogo">,

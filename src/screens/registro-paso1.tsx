@@ -1,12 +1,12 @@
 import { StyleSheet, Text, View } from "react-native";
 import type { NativeStackScreenProps } from "@react-navigation/native-stack";
 
-import { Field } from "../components/field";
-import { AppButton } from "../components/app-button";
-import { GlassCard } from "../components/glass-card";
-import { ScreenHeader } from "../components/screen-header";
-import type { RootStackParams } from "../navigation/app-navigator";
-import { colors, fontFamily, radius, spacing } from "../theme";
+import { Field } from "@/components/field";
+import { AppButton } from "@/components/app-button";
+import { GlassCard } from "@/components/glass-card";
+import { ScreenHeader } from "@/components/screen-header";
+import type { RootStackParams } from "@/navigation/app-navigator";
+import { colors, fontFamily, radius, spacing } from "@/theme";
 
 type Props = NativeStackScreenProps<RootStackParams, "RegistroPaso1">;
 

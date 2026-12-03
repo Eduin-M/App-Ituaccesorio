@@ -2,7 +2,7 @@
  * Datos mock de la app cliente (SOLO VISUAL — sin API).
  * Estructura inspirada en los endpoints de la web oficial.
  */
-import { tasas } from "../theme";
+import { tasas } from "@/theme";
 
 export type Clase = "Teléfonos" | "Accesorios" | "Repuestos" | "Protección";
 
@@ -206,6 +206,6 @@ export function soloBs(usd: number): string {
   return fmtBs.format(usd * tasas.oficial);
 }
 
-export { tasas } from "../theme";
+export { tasas } from "@/theme";
 
 export const USUARIO_MOCK = { nombre: "Ana", rol: "Cliente" };

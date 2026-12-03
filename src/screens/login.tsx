@@ -2,12 +2,12 @@ import { useEffect } from "react";
 import { KeyboardAvoidingView, Platform, Pressable, StyleSheet, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import type { NativeStackScreenProps } from "@react-navigation/native-stack";
-import { Field } from "../components/field";
-import { AppButton } from "../components/app-button";
-import { GlassCard } from "../components/glass-card";
-import type { RootStackParams } from "../navigation/app-navigator";
-import { useApp } from "../store";
-import { colors, fontFamily, radius, spacing } from "../theme";
+import { Field } from "@/components/field";
+import { AppButton } from "@/components/app-button";
+import { GlassCard } from "@/components/glass-card";
+import type { RootStackParams } from "@/navigation/app-navigator";
+import { useApp } from "@/store";
+import { colors, fontFamily, radius, spacing } from "@/theme";
 
 type Props = NativeStackScreenProps<RootStackParams, "Login">;
 
