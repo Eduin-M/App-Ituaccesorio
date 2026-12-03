@@ -1,7 +1,7 @@
 import { Pressable, StyleSheet, Switch, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 
-import { colors, fontFamily, radius, spacing } from "@/theme";
+import { colors, fontFamily, radius, spacing } from "../theme";
 
 type Props = {
   icono: keyof typeof Ionicons.glyphMap;

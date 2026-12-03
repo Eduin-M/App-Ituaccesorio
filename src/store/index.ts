@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from "react";
 
-import { PRODUCTOS, USUARIO_MOCK, type Producto } from "@/data/mock";
+import { PRODUCTOS, USUARIO_MOCK, type Producto } from "../data/mock";
 
 /**
  * Estado global mínimo de la app (fase mock): sesión + carrito.

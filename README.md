@@ -1,56 +1,29 @@
-# Welcome to your Expo app 👋
+# Ituaccesorio
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicación móvil de Ituaccesorio hecha con Expo, React Native y TypeScript.
 
-## Get started
-
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Ejecutar localmente
 
 ```bash
-npm run reset-project
+pnpm install
+pnpm start
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+## Abrir en Expo Snack desde GitHub
 
-### Other setup steps
+El proyecto está preparado para importarse desde su repositorio público:
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+1. Abre [Expo Snack](https://snack.expo.dev/).
+2. Usa la opción para importar desde GitHub y pega `https://github.com/Eduin-M/App-Ituaccesorio`.
+3. Snack detecta el punto de entrada `App.tsx` en la raíz y las dependencias definidas en `package.json`.
 
-## Learn more
+Los imports entre archivos son relativos para que Snack pueda resolverlos al cargar el repositorio. La aplicación usa Expo SDK 58.
 
-To learn more about developing your project with Expo, look at the following resources:
+## Estructura
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- `App.tsx`: punto de entrada de la aplicación.
+- `src/components/`: componentes reutilizables.
+- `src/navigation/`: navegación con React Navigation.
+- `src/screens/`: pantallas.
+- `src/store/`: estado de la aplicación.
+- `src/theme/`: colores y estilos compartidos.

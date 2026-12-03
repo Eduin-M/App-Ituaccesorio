@@ -1,7 +1,7 @@
 import { Text, TextInput, View, StyleSheet, type TextInputProps } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 
-import { colors, fontFamily, radius, spacing } from "@/theme";
+import { colors, fontFamily, radius, spacing } from "../theme";
 
 type Props = {
   label: string;

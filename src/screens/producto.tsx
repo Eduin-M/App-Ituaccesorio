@@ -3,14 +3,14 @@ import { Alert, ScrollView, StyleSheet, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import type { NativeStackScreenProps } from "@react-navigation/native-stack";
 
-import { AppButton } from "@/components/app-button";
-import { GlassCard } from "@/components/glass-card";
-import { ScreenHeader } from "@/components/screen-header";
-import { Stepper } from "@/components/stepper";
-import { PRODUCTOS, aUsd, aBs } from "@/data/mock";
-import type { RootStackParams } from "@/navigation/app-navigator";
-import { useApp } from "@/store";
-import { colors, fontFamily, radius, spacing } from "@/theme";
+import { AppButton } from "../components/app-button";
+import { GlassCard } from "../components/glass-card";
+import { ScreenHeader } from "../components/screen-header";
+import { Stepper } from "../components/stepper";
+import { PRODUCTOS, aUsd, aBs } from "../data/mock";
+import type { RootStackParams } from "../navigation/app-navigator";
+import { useApp } from "../store";
+import { colors, fontFamily, radius, spacing } from "../theme";
 
 type Props = NativeStackScreenProps<RootStackParams, "Producto">;
 

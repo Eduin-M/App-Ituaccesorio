@@ -2,12 +2,12 @@ import { useState } from "react";
 import { Alert, ScrollView, StyleSheet, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 
-import { AppButton } from "@/components/app-button";
-import { GlassCard } from "@/components/glass-card";
-import { OptionRow } from "@/components/option-row";
-import { ScreenHeader } from "@/components/screen-header";
-import { useApp } from "@/store";
-import { colors, fontFamily, radius, spacing } from "@/theme";
+import { AppButton } from "../components/app-button";
+import { GlassCard } from "../components/glass-card";
+import { OptionRow } from "../components/option-row";
+import { ScreenHeader } from "../components/screen-header";
+import { useApp } from "../store";
+import { colors, fontFamily, radius, spacing } from "../theme";
 
 export default function PerfilScreen() {
   const { usuario, cerrarSesion } = useApp();

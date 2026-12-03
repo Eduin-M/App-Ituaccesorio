@@ -2,11 +2,11 @@ import { StyleSheet, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import type { NativeStackScreenProps } from "@react-navigation/native-stack";
 
-import { AppButton } from "@/components/app-button";
-import { GlassCard } from "@/components/glass-card";
-import { METODOS_PAGO, aUsd, soloBs } from "@/data/mock";
-import type { RootStackParams } from "@/navigation/app-navigator";
-import { colors, fontFamily, radius, spacing } from "@/theme";
+import { AppButton } from "../components/app-button";
+import { GlassCard } from "../components/glass-card";
+import { METODOS_PAGO, aUsd, soloBs } from "../data/mock";
+import type { RootStackParams } from "../navigation/app-navigator";
+import { colors, fontFamily, radius, spacing } from "../theme";
 
 type Props = NativeStackScreenProps<RootStackParams, "PagoExitoso">;
 

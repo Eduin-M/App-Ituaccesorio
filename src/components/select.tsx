@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Modal, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 
-import { colors, fontFamily, radius, spacing } from "@/theme";
+import { colors, fontFamily, radius, spacing } from "../theme";
 
 type Props = {
   valor: string;

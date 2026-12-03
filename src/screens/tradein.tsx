@@ -2,9 +2,9 @@ import { useMemo, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 
-import { AppButton } from "@/components/app-button";
-import { GlassCard } from "@/components/glass-card";
-import { Select } from "@/components/select";
+import { AppButton } from "../components/app-button";
+import { GlassCard } from "../components/glass-card";
+import { Select } from "../components/select";
 import {
   FALLAS_TRADEIN,
   MODELOS_TRADEIN,
@@ -14,8 +14,8 @@ import {
   type EquipoTradeIn,
   type ModeloTradeIn,
   type VarianteTradeIn,
-} from "@/data/mock";
-import { colors, fontFamily, radius, spacing } from "@/theme";
+} from "../data/mock";
+import { colors, fontFamily, radius, spacing } from "../theme";
 
 /** Cotización mock: precio base − costo de fallas seleccionadas. */
 function calcularCotizacion(equipo: EquipoTradeIn, clavesFallas: string[], liberado: boolean) {

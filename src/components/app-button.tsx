@@ -1,6 +1,6 @@
 import { Pressable, StyleSheet, Text, type StyleProp, type ViewStyle } from "react-native";
 
-import { colors, fontFamily, radius } from "@/theme";
+import { colors, fontFamily, radius } from "../theme";
 
 type Variant = "primary" | "ghost" | "danger";
 

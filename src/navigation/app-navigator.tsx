@@ -4,18 +4,18 @@ import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { NavigationContainer, type NavigatorScreenParams } from "@react-navigation/native";
 import { StyleSheet } from "react-native";
 
-import CatalogoScreen from "@/screens/catalogo";
-import TradeInScreen from "@/screens/tradein";
-import CarritoScreen from "@/screens/carrito";
-import LoginScreen from "@/screens/login";
-import RegistroPaso1 from "@/screens/registro-paso1";
-import RegistroPaso2 from "@/screens/registro-paso2";
-import CheckoutScreen from "@/screens/checkout";
-import PagoExitosoScreen from "@/screens/pago-exitoso";
-import PerfilScreen from "@/screens/perfil";
-import ProductoScreen from "@/screens/producto";
-import { colors, fontFamily } from "@/theme";
-import { useApp } from "@/store";
+import CatalogoScreen from "../screens/catalogo";
+import TradeInScreen from "../screens/tradein";
+import CarritoScreen from "../screens/carrito";
+import LoginScreen from "../screens/login";
+import RegistroPaso1 from "../screens/registro-paso1";
+import RegistroPaso2 from "../screens/registro-paso2";
+import CheckoutScreen from "../screens/checkout";
+import PagoExitosoScreen from "../screens/pago-exitoso";
+import PerfilScreen from "../screens/perfil";
+import ProductoScreen from "../screens/producto";
+import { colors, fontFamily } from "../theme";
+import { useApp } from "../store";
 
 export type RootStackParams = {
   Login: undefined;
